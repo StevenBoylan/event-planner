@@ -1,0 +1,16 @@
+# Google credentials — NEVER commit this
+credentials.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
